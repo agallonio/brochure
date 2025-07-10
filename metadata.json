@@ -1,0 +1,6 @@
+{
+  "name": "AI Brochure Generator",
+  "description": "Create professional tri-fold brochures for your event. Just describe the contents, and let AI design a custom brochure with beautiful imagery and compelling text.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
